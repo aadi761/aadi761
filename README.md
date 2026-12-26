@@ -1,5 +1,24 @@
-# About Me: ![](https://komarev.com/ghpvc/?username=aadi761&color=blue)
- I’m a Computer Science engineering student passionate about building real world systems and understanding how things work under the hood. I have a strong foundation in Data Structures & Algorithms (DSA) and enjoy solving problems efficiently.<br><br>I’m also exploring Machine Learning (ML) and developing an interest in Reverse Engineering, where I dive into low-level system behavior and software internals.<br><br>I enjoy creating practical tools and interactive visualizations that simplify complex concepts and provide deeper insight into how systems operate.
+# Hi, I'm Aaditya: ![](https://komarev.com/ghpvc/?username=aadi761&color=blue)
+ 
+I'm a Computer Science student specializing in AI, interested in building practical software solutions, exploring emerging technologies, and solving real-world problems through code.
+I enjoy working at the intersection of AI, software engineering, and research. I like experimenting with new tools, rapidly prototyping ideas, and turning concepts into functional projects.
+
+What I Work On:
+
+AI & Machine Learning: Deep Learning, Computer Vision, Explainable AI (XAI).
+Software Development: Python, problem-solving, algorithms, and application development.
+AI Exploration: LLMs, AI-powered tools, rapid prototyping, and vibe coding.
+Research & Development: Experimentation, testing ideas, evaluating results, and improving solutions.
+
+Tech Stack:
+
+Languages: Python, C++, SQL
+AI/ML: TensorFlow, PyTorch, Scikit-learn, OpenCV
+Tools: Git, GitHub, Jupyter Notebook, Kaggle
+
+Current Focus
+
+Exploring AI-driven development, building practical projects, strengthening software engineering skills, and learning how to turn complex requirements into working solutions.
 
  🚀 Featured Projects
 1. 📋 [Kanban Project Management System](https://github.com/aadi761/Kanban-Project-Management---Trello)
