@@ -2,7 +2,7 @@
  I’m a Computer Science engineering student passionate about building real world systems and understanding how things work under the hood. I have a strong foundation in Data Structures & Algorithms (DSA) and enjoy solving problems efficiently.<br><br>I’m also exploring Machine Learning (ML) and developing an interest in Reverse Engineering, where I dive into low-level system behavior and software internals.<br><br>I enjoy creating practical tools and interactive visualizations that simplify complex concepts and provide deeper insight into how systems operate.
 
  🚀 Featured Projects
-1. 📋 Kanban Project Management System
+1. 📋 [Kanban Project Management System](https://github.com/aadi761/Kanban-Project-Management---Trello)
 Tech Stack: React, Vite, Node.js, Express.js, PostgreSQL, Tailwind CSS
 
 A full-stack Trello-style project management application designed to organize tasks and streamline workflows.
@@ -14,7 +14,7 @@ REST API integration with PostgreSQL for persistent data storage.
 Responsive interface with dark and light themes.
 Deployed using Vercel, Render, and Neon PostgreSQL.
 
-2. 📍 Location Notifier – Geo-Fence System
+2. 📍[Fence It – Geo-Fence System](https://github.com/aadi761/fence-it)
 Tech Stack: React, Node.js, Express.js, MongoDB, Leaflet, Web Push API
 
 A real-time location tracking application that triggers browser push notifications when users enter or exit predefined geographical boundaries.
@@ -26,7 +26,7 @@ Intelligent location polling with accuracy-based radius adjustment.
 Dwell-time detection to minimize false notifications.
 Offline location update queuing and synchronization.
 
-3. 📰 AI-Driven News Summarization and Bias Detection Using Transformers
+3. 📰 [AI-Driven News Summarization and Bias Detection Using Transformers](https://github.com/aadi761/news-summary-bias-shift-analysis)
 Tech Stack: Python, BERT, BART, T5, Pegasus, Hugging Face Transformers
 
 A research project investigating whether transformer-based news summarization models preserve the political orientation of original news articles.
@@ -41,7 +41,7 @@ Research: Accepted at ICDAM 2026.
 
 Other Projects:
 
-📋 Clipify (Clipboard Tracker) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 File Fragmentation Visualizer – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
+📋 [Clipify (Clipboard Tracker)](https://github.com/aadi761/clipify) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 [File Fragmentation Visualizer](https://github.com/aadi761/Fragmentation-Simulator) – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aadityasehrawat1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aadityasehrawat761@gmail.com) 
