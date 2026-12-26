@@ -68,6 +68,14 @@ Research: Accepted at ICDAM 2026.
 
 📋 [Clipify (Clipboard Tracker)](https://github.com/aadi761/clipify) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 [File Fragmentation Visualizer](https://github.com/aadi761/Fragmentation-Simulator) – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
 
+## 📚 Research & Publications
+
+Interested in exploring the intersection of AI, responsible machine learning, and real-world applications.
+
+- **AI-Driven News Summarization and Bias Detection Using Transformers** – Accepted, ICDAM 2026.
+- **Auditing Deep Skin-Lesion Classifiers: A Quantitative Comparison of Grad-CAM, LIME, SHAP and LRP with Shortcut-Learning and Data-Leakage Diagnostics** – Accepted, ICMLANT 2026.
+
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aadityasehrawat1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aadityasehrawat761@gmail.com) 
 
