@@ -4,7 +4,7 @@ I'm a Computer Science student specializing in AI, interested in building practi
 
 I enjoy working at the intersection of AI, software engineering, and research. I like experimenting with new tools, rapidly prototyping ideas, and turning concepts into functional projects.
 
-What I Work On:
+## **What I Work On**:
 
 📍AI & Machine Learning: Deep Learning, Computer Vision, Explainable AI (XAI).
 
@@ -14,7 +14,7 @@ What I Work On:
 
 📍Research & Development: Experimentation, testing ideas, evaluating results, and improving solutions.
 
-Tech Stack:
+## **Tech Stack**:
 
 📍Languages: Python, C++, SQL
 
@@ -22,11 +22,11 @@ Tech Stack:
 
 📍Tools: Git, GitHub, Jupyter Notebook, Kaggle
 
-Current Focus
+## **Current Focus**
 
 Exploring AI-driven development, building practical projects, strengthening software engineering skills, and learning how to turn complex requirements into working solutions.
 
- 🚀 Featured Projects
+ ## 🚀 **Featured Projects**
  1. 📋 [Kanban Project Management System](https://github.com/aadi761/Kanban-Project-Management---Trello)
 Tech Stack: React, Vite, Node.js, Express.js, PostgreSQL, Tailwind CSS
 
@@ -64,7 +64,7 @@ Developed sentence injection, prefix conditioning, and hybrid bias correction st
 Improved ideological preservation from 34.5% to 93.8% in the reported experiments.
 Research: Accepted at ICDAM 2026.
 
-Other Projects:
+**Other Projects**:
 
 📋 [Clipify (Clipboard Tracker)](https://github.com/aadi761/clipify) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 [File Fragmentation Visualizer](https://github.com/aadi761/Fragmentation-Simulator) – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
 
