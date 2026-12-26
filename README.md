@@ -1,6 +1,58 @@
 # About Me: ![](https://komarev.com/ghpvc/?username=aadi761&color=blue)
- I’m a Computer Science engineering student passionate about building real world systems and understanding how things work under the hood. I have a strong foundation in Data Structures & Algorithms (DSA) and enjoy solving problems efficiently.<br><br>I’m also exploring Machine Learning (ML) and developing an interest in Reverse Engineering, where I dive into low-level system behavior and software internals.<br><br>I enjoy creating practical tools and interactive visualizations that simplify complex concepts and provide deeper insight into how systems operate.<br><br>Projects :<br><br>📍 Geo-Fence Notification System – Tech: React, Node.js, Express, Leaflet, Web Push API – <br>Built a real-time geo-tracking system that triggers push notifications on entering/exiting custom boundaries, with smart location polling, dwell-time handling, and offline queue support<br><br>📋 Clipify (Clipboard Tracker) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 File Fragmentation Visualizer – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
+ I’m a Computer Science engineering student passionate about building real world systems and understanding how things work under the hood. I have a strong foundation in Data Structures & Algorithms (DSA) and enjoy solving problems efficiently.<br><br>I’m also exploring Machine Learning (ML) and developing an interest in Reverse Engineering, where I dive into low-level system behavior and software internals.<br><br>I enjoy creating practical tools and interactive visualizations that simplify complex concepts and provide deeper insight into how systems operate.
 
+ 🚀 Featured Projects
+1. 📋 Kanban Project Management System
+Tech Stack: React, Vite, Node.js, Express.js, PostgreSQL, Tailwind CSS
+
+A full-stack Trello-style project management application designed to organize tasks and streamline workflows.
+
+Multiple project boards with customizable lists and cards.
+Drag-and-drop task and list management.
+Task labels, priorities, checklists, due dates, and activity tracking.
+REST API integration with PostgreSQL for persistent data storage.
+Responsive interface with dark and light themes.
+Deployed using Vercel, Render, and Neon PostgreSQL.
+
+2. 📍 Location Notifier – Geo-Fence System
+Tech Stack: React, Node.js, Express.js, MongoDB, Leaflet, Web Push API
+
+A real-time location tracking application that triggers browser push notifications when users enter or exit predefined geographical boundaries.
+
+Interactive maps with circular and polygonal geo-fence creation.
+Real-time location tracking and event logging.
+Push notifications using the Web Push API.
+Intelligent location polling with accuracy-based radius adjustment.
+Dwell-time detection to minimize false notifications.
+Offline location update queuing and synchronization.
+
+3. 🧠 Explainable AI for Skin Lesion Classification
+Tech Stack: Python, PyTorch, VGG16, Grad-CAM, LIME, SHAP, LRP, Captum
+
+A research-oriented project investigating deep learning reliability and interpretability in six-class skin lesion image classification.
+
+Developed a deep learning classification pipeline using VGG16.
+Conducted perceptual-hashing-based near-duplicate detection and data leakage audits.
+Implemented group-aware dataset splitting.
+Compared four Explainable AI techniques: Grad-CAM, LIME, SHAP, and Layer-wise Relevance Propagation.
+Evaluated explanation faithfulness, robustness, computational cost, and agreement.
+Achieved 97.34% test accuracy and 0.9729 macro F1-score in the documented experiment.
+Research: Accepted at ICMLANT 2026.
+
+4. 📰 AI-Driven News Summarization and Bias Detection Using Transformers
+Tech Stack: Python, BERT, BART, T5, Pegasus, Hugging Face Transformers
+
+A research project investigating whether transformer-based news summarization models preserve the political orientation of original news articles.
+
+Fine-tuned a BERT-based political bias classification model.
+Evaluated BART, T5, and Pegasus for automatic news summarization.
+Analyzed ideological shifts between original articles and generated summaries.
+Identified trigger sentences associated with ideological reassignment.
+Developed sentence injection, prefix conditioning, and hybrid bias correction strategies.
+Improved ideological preservation from 34.5% to 93.8% in the reported experiments.
+Research: Accepted at ICDAM 2026.
+
+📍 Geo-Fence Notification System – Tech: React, Node.js, Express, Leaflet, Web Push API – <br>Built a real-time geo-tracking system that triggers push notifications on entering/exiting custom boundaries, with smart location polling, dwell-time handling, and offline queue support<br><br>📋 Clipify (Clipboard Tracker) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 File Fragmentation Visualizer – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aadityasehrawat1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aadityasehrawat761@gmail.com) 
