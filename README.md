@@ -1,27 +1,33 @@
 # Hi, I'm Aaditya: ![](https://komarev.com/ghpvc/?username=aadi761&color=blue)
  
 I'm a Computer Science student specializing in AI, interested in building practical software solutions, exploring emerging technologies, and solving real-world problems through code.
+
 I enjoy working at the intersection of AI, software engineering, and research. I like experimenting with new tools, rapidly prototyping ideas, and turning concepts into functional projects.
 
 What I Work On:
 
-AI & Machine Learning: Deep Learning, Computer Vision, Explainable AI (XAI).
-Software Development: Python, problem-solving, algorithms, and application development.
-AI Exploration: LLMs, AI-powered tools, rapid prototyping, and vibe coding.
-Research & Development: Experimentation, testing ideas, evaluating results, and improving solutions.
+📍AI & Machine Learning: Deep Learning, Computer Vision, Explainable AI (XAI).
+
+📍Software Development: Python, problem-solving, algorithms, and application development.
+
+📍AI Exploration: LLMs, AI-powered tools, rapid prototyping, and vibe coding.
+
+📍Research & Development: Experimentation, testing ideas, evaluating results, and improving solutions.
 
 Tech Stack:
 
-Languages: Python, C++, SQL
-AI/ML: TensorFlow, PyTorch, Scikit-learn, OpenCV
-Tools: Git, GitHub, Jupyter Notebook, Kaggle
+📍Languages: Python, C++, SQL
+
+📍AI/ML: TensorFlow, PyTorch, Scikit-learn, OpenCV
+
+📍Tools: Git, GitHub, Jupyter Notebook, Kaggle
 
 Current Focus
 
 Exploring AI-driven development, building practical projects, strengthening software engineering skills, and learning how to turn complex requirements into working solutions.
 
  🚀 Featured Projects
-1. 📋 [Kanban Project Management System](https://github.com/aadi761/Kanban-Project-Management---Trello)
+ 1. 📋 [Kanban Project Management System](https://github.com/aadi761/Kanban-Project-Management---Trello)
 Tech Stack: React, Vite, Node.js, Express.js, PostgreSQL, Tailwind CSS
 
 A full-stack Trello-style project management application designed to organize tasks and streamline workflows.
