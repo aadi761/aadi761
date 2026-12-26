@@ -26,20 +26,7 @@ Intelligent location polling with accuracy-based radius adjustment.
 Dwell-time detection to minimize false notifications.
 Offline location update queuing and synchronization.
 
-3. 🧠 Explainable AI for Skin Lesion Classification
-Tech Stack: Python, PyTorch, VGG16, Grad-CAM, LIME, SHAP, LRP, Captum
-
-A research-oriented project investigating deep learning reliability and interpretability in six-class skin lesion image classification.
-
-Developed a deep learning classification pipeline using VGG16.
-Conducted perceptual-hashing-based near-duplicate detection and data leakage audits.
-Implemented group-aware dataset splitting.
-Compared four Explainable AI techniques: Grad-CAM, LIME, SHAP, and Layer-wise Relevance Propagation.
-Evaluated explanation faithfulness, robustness, computational cost, and agreement.
-Achieved 97.34% test accuracy and 0.9729 macro F1-score in the documented experiment.
-Research: Accepted at ICMLANT 2026.
-
-4. 📰 AI-Driven News Summarization and Bias Detection Using Transformers
+3. 📰 AI-Driven News Summarization and Bias Detection Using Transformers
 Tech Stack: Python, BERT, BART, T5, Pegasus, Hugging Face Transformers
 
 A research project investigating whether transformer-based news summarization models preserve the political orientation of original news articles.
@@ -51,6 +38,8 @@ Identified trigger sentences associated with ideological reassignment.
 Developed sentence injection, prefix conditioning, and hybrid bias correction strategies.
 Improved ideological preservation from 34.5% to 93.8% in the reported experiments.
 Research: Accepted at ICDAM 2026.
+
+Other Projects:
 
 📋 Clipify (Clipboard Tracker) – Tech: Python, Windows APIs – <br>Developed a low-level clipboard monitoring tool that logs real-time changes with process/window identification, data previews, debounce handling, and optional JSON-based event tracking<br><br>🧩 File Fragmentation Visualizer – Tech: React, Material UI – <br>Created an interactive visualization tool to simulate file fragmentation, demonstrate allocation strategies (First Fit, Best Fit), and perform defragmentation with real-time metrics and insights
 
